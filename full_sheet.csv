@@ -1,0 +1,21 @@
+PO Number,PO Date,Supplier Name,Item Description,Qty Ordered,Unit Price ($),Total Amount ($),Expected Delivery
+PO-2026-001,11/7/2026,Tan Brothers Metal Works,Galvanised Steel Bolts (Box of 100),50,18,900,21/7/2026
+PO-2026-002,11/7/2026,Tan Brothers Metal Works,Stainless Steel Nuts (Box of 200),30,22.5,675,21/7/2026
+PO-2026-003,12/7/2026,Lim Heng Safety Supplies,Safety Helmets (Class A),100,12,"1,200.00",26/7/2026
+PO-2026-004,12/7/2026,Lim Heng Safety Supplies,High-Vis Safety Vests,80,8.5,680,26/7/2026
+PO-2026-005,13/7/2026,Chong Hin Tools Pte Ltd,Cordless Drill (18V),10,185,"1,850.00",27/7/2026
+PO-2026-006,13/7/2026,Chong Hin Tools Pte Ltd,Drill Bit Set (20-piece),25,34,850,27/7/2026
+PO-2026-007,14/7/2026,Wee Seng Industrial Supplies,"PVC Pipe (2-inch, per metre)",200,4.2,840,28/7/2026
+PO-2026-008,14/7/2026,Wee Seng Industrial Supplies,"Pipe Fittings (Elbow, 2-inch)",150,2.8,420,28/7/2026
+PO-2026-009,15/7/2026,Apex Abrasives Pte Ltd,Grinding Discs (Box of 25),40,27,"1,080.00",29/7/2026
+PO-2026-010,15/7/2026,Apex Abrasives Pte Ltd,Cutting Discs (Box of 25),40,25,"1,000.00",29/7/2026
+PO-2026-011,16/7/2026,Redhill Fasteners Sdn Bhd,Hex Head Screws M8 (Box of 500),20,31,620,30/7/2026
+PO-2026-012,16/7/2026,Redhill Fasteners Sdn Bhd,Washers M8 (Box of 1000),20,15,300,30/7/2026
+PO-2026-013,17/7/2026,SG Electrical Wholesale,Cable Ties (Pack of 100),60,5.5,330,31/7/2026
+PO-2026-014,17/7/2026,SG Electrical Wholesale,Electrical Tape (Roll),120,1.8,216,31/7/2026
+PO-2026-015,19/7/2026,Tan Brothers Metal Works,Mild Steel Flat Bar (3m length),60,14.5,870,2/8/2026
+PO-2026-016,21/7/2026,Pacific Paint & Coatings,Epoxy Floor Paint (5L tin),24,68,"1,632.00",4/8/2026
+PO-2026-017,21/7/2026,Pacific Paint & Coatings,Rust-Inhibiting Primer (5L tin),12,55,660,4/8/2026
+PO-2026-018,23/7/2026,Bright Star Hardware Pte Ltd,Padlocks (Heavy Duty),35,22,770,6/8/2026
+PO-2026-019,23/7/2026,Bright Star Hardware Pte Ltd,Steel Chains (per metre),100,6.8,680,6/8/2026
+PO-2026-020,25/7/2026,Lim Heng Safety Supplies,Safety Goggles (Anti-fog),150,7,"1,050.00",8/8/2026

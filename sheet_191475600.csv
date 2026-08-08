@@ -1,0 +1,20 @@
+GRN Number,GRN Date,PO Number,Supplier Name,Item Description,Qty Ordered,Qty Received,Condition,Received By
+GRN-2026-001,21/7/2026,PO-2026-001,Tan Brothers Metal Works,Galvanised Steel Bolts (Box of 100),50,50,Good,Michael Tan
+GRN-2026-002,22/7/2026,PO-2026-002,Tan Brothers Metal Works,Stainless Steel Nuts (Box of 200),30,28,Good,Michael Tan
+GRN-2026-003,26/7/2026,PO-2026-003,Lim Heng Safety Supplies,Safety Helmets (Class A),100,100,Good,Rajan Pillai
+GRN-2026-004,26/7/2026,PO-2026-004,Lim Heng Safety Supplies,High-Vis Safety Vests,80,80,Good,Rajan Pillai
+GRN-2026-005,28/7/2026,PO-2026-005,Chong Hin Tools Pte Ltd,Cordless Drill (18V),10,10,Good,Michael Tan
+GRN-2026-006,28/7/2026,PO-2026-006,Chong Hin Tools Pte Ltd,Drill Bit Set (20-piece),25,25,Good,Michael Tan
+GRN-2026-007,29/7/2026,PO-2026-007,Wee Seng Industrial Supplies,"PVC Pipe (2-inch, per metre)",200,200,Good,Rajan Pillai
+GRN-2026-008,30/7/2026,PO-2026-008,Wee Seng Industrial Supplies,"Pipe Fittings (Elbow, 2-inch)",150,120,Good,Rajan Pillai
+GRN-2026-009,30/7/2026,PO-2026-009,Apex Abrasives Pte Ltd,Grinding Discs (Box of 25),40,40,Good,Michael Tan
+GRN-2026-010,31/7/2026,PO-2026-010,Apex Abrasives Pte Ltd,Cutting Discs (Box of 25),40,40,Damaged (5 boxes),Michael Tan
+GRN-2026-011,31/7/2026,PO-2026-011,Redhill Fasteners Sdn Bhd,Hex Head Screws M8 (Box of 500),20,20,Good,Rajan Pillai
+GRN-2026-012,31/7/2026,PO-2026-012,Redhill Fasteners Sdn Bhd,Washers M8 (Box of 1000),20,20,Good,Rajan Pillai
+GRN-2026-013,1/8/2026,PO-2026-013,SG Electrical Wholesale,Cable Ties (Pack of 100),60,60,Good,Michael Tan
+GRN-2026-014,1/8/2026,PO-2026-014,SG Electrical Wholesale,Electrical Tape (Roll),120,120,Good,Michael Tan
+GRN-2026-015,3/8/2026,PO-2026-015,Tan Brothers Metal Works,Mild Steel Flat Bar (3m length),60,60,Good,Michael Tan
+GRN-2026-016,5/8/2026,PO-2026-016,Pacific Paint & Coatings,Epoxy Floor Paint (5L tin),24,24,Good,Michael Tan
+GRN-2026-017,5/8/2026,PO-2026-017,Pacific Paint & Coatings,Rust-Inhibiting Primer (5L tin),12,12,Good,Rajan Pillai
+GRN-2026-018,7/8/2026,PO-2026-018,Bright Star Hardware Pte Ltd,Padlocks (Heavy Duty),35,35,Good,Rajan Pillai
+GRN-2026-019,7/8/2026,PO-2026-019,Bright Star Hardware Pte Ltd,Steel Chains (per metre),100,100,Good,Rajan Pillai

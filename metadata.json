@@ -1,0 +1,6 @@
+{
+  "name": "Boon Huat Payment Due Date Checker",
+  "description": "Accounts payable assistant to analyze invoice details, calculate exact due dates, flag anomalies, and format AP records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
